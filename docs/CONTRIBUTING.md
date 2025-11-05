@@ -10,7 +10,18 @@ Before contributing, make sure you have the following installed:
 - Python 3.8+
 - Git
 - pip (Python package manager)
-- A code editor such as VSCode or PyCharm
+
+
+We recommand the use of VS Code with the following extension installed:
+
+- [**autoDocstring – Python Docstring Generator**](https://marketplace.visualstudio.com/items?itemName=njpwerner.autodocstring)  
+  *(Maintained by Nils Werner — used to generate Google-style Python docstrings automatically in VS Code.)*
+
+To install it:
+1. Open VS Code
+2. Go to the Extensions tab (`Ctrl+Shift+X`)
+3. Search for **autoDocstring**
+4. Click **Install**
 
 ### 2. Fork and Clone the Repository
 
